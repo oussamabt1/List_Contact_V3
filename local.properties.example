@@ -1,0 +1,3 @@
+# Copiez ce fichier en "local.properties" (ignoré par Git) et renseignez votre clé.
+# sdk.dir est ajouté automatiquement par Android Studio.
+MAPS_API_KEY=VOTRE_CLE_GOOGLE_MAPS_ICI

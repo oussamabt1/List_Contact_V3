@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts V3</string>
+    <string name="search_hint">Rechercher (nom, prénom, téléphone)</string>
+    <string name="no_result">Aucun contact ne correspond à votre recherche.</string>
+    <string name="hint_nom">Nom *</string>
+    <string name="hint_prenom">Prénom *</string>
+    <string name="hint_tel">Téléphone *</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_lat">Latitude (-90 à 90)</string>
+    <string name="hint_lon">Longitude (-180 à 180)</string>
+    <string name="btn_gallery">Galerie</string>
+    <string name="btn_camera">Caméra</string>
+    <string name="btn_call">Appeler</string>
+    <string name="btn_email">Envoyer un e-mail</string>
+    <string name="btn_map">Voir sur la carte</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_back_detail">Retour au détail</string>
+    <string name="photo_desc">Photo du contact</string>
+    <string name="err_required">Champ obligatoire</string>
+    <string name="err_email">Adresse e-mail invalide</string>
+    <string name="err_coord_pair">Renseignez latitude et longitude (ou laissez les deux vides)</string>
+    <string name="err_coord_nan">Valeur numérique attendue (ex. 36.8065)</string>
+    <string name="err_coord_range">Valeur comprise entre %1$d et %2$d attendue</string>
+    <string name="err_no_phone">Saisissez un numéro de téléphone pour appeler</string>
+    <string name="err_no_email">Saisissez une adresse e-mail pour écrire</string>
+    <string name="err_no_dialer">Aucune application de téléphonie disponible</string>
+    <string name="err_no_mail_app">Aucune application de messagerie disponible</string>
+    <string name="err_no_gallery">Aucune application de galerie disponible</string>
+    <string name="err_no_camera">Aucune application appareil photo disponible</string>
+    <string name="err_photo">Impossible de charger cette image</string>
+    <string name="msg_cancelled">Action annulée</string>
+    <string name="msg_saved">Contact enregistré</string>
+    <string name="msg_not_found">Contact introuvable</string>
+    <string name="map_no_coords">Aucune position GPS n\'est définie pour ce contact. Saisissez une latitude et une longitude dans la fiche, puis enregistrez.</string>
+    <string name="map_invalid_coords">Les coordonnées de ce contact sont invalides (latitude -90 à 90, longitude -180 à 180).</string>
+</resources>
